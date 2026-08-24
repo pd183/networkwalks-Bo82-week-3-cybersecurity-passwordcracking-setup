@@ -138,44 +138,41 @@ Screenshots from the practical implementation can be added below.
 
 
 **2. PDF Hash Extraction**
-
+<img width="1600" height="805" alt="image" src="https://github.com/user-attachments/assets/ba70e6fa-110f-4f31-a3f7-ba16b75c0e9a" />
 
 
 **3. Hash File**
 
-*Add screenshot here.*
+<img width="1600" height="761" alt="image" src="https://github.com/user-attachments/assets/caae93eb-80c4-49ad-93d3-6f89ae836017" />
+
+
 
 **4. Johnny Password-Recovery Process**
 
-*Add screenshot here.*
+<img width="1600" height="848" alt="image" src="https://github.com/user-attachments/assets/23c0882a-32e5-471c-b4ab-eeb41b07e449" />
+
 
 **5. Lab PDF Verification**
 
-*Add screenshot here.*
+<img width="1287" height="841" alt="image" src="https://github.com/user-attachments/assets/b4fc9c2b-94a9-4e07-bba1-8e74301b34cd" />
+<img width="1292" height="878" alt="image" src="https://github.com/user-attachments/assets/896fe9c5-6735-4fc6-8c9f-1d7caf24e3d5" />
 
 ---
 
 ### Module 2 – NetworkWalks Tools
 
 **1. NetworkWalks Hash Calculator**
+<img width="1600" height="802" alt="image" src="https://github.com/user-attachments/assets/7af798ed-c066-4101-af74-1bceb1ffad09" />
 
-*Add screenshot here.*
+**2. Password-Recovery Result**
 
-**2. Extracted PDF Hash**
+<img width="1600" height="809" alt="image" src="https://github.com/user-attachments/assets/06cf99ee-d8a1-4f93-a339-75b50a08f0ca" />
 
-*Add screenshot here.*
 
-**3. NetworkWalks Password Cracker**
+**3. PDF Verification**
 
-*Add screenshot here.*
+*A<img width="1287" height="841" alt="image" src="https://github.com/user-attachments/assets/8a8ead18-88df-4eef-9ac1-0542511c7ac9" />
 
-**4. Password-Recovery Result**
-
-*Add screenshot here.*
-
-**5. PDF Verification**
-
-*Add screenshot here.*
 
 ---
 
